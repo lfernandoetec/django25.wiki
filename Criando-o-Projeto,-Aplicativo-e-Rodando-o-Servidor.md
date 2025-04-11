@@ -14,12 +14,24 @@ Um **projeto** Django é a estrutura principal que agrupa todas as configuraçõ
 django-admin startproject jurassiquiz
 ```
 
+ou
+
+```bash
+django-admin startproject mythquiz
+```
+
 Este comando pode falhar em alguns ambientes, principalmente se o Django não estiver no PATH corretamente.
 
 ### ✅ Comando recomendado:
 
 ```bash
 python -m django startproject jurassiquiz
+```
+
+ou
+
+```bash
+python -m django startproject mythquiz
 ```
 
 Este comando é mais seguro pois garante que o Django seja executado usando o Python atualmente configurado no sistema (inclusive em ambientes virtuais).
@@ -34,6 +46,13 @@ Uma **aplicação** é um módulo ou funcionalidade do projeto. Em nosso caso, v
 
 ```bash
 cd jurassiquiz
+python manage.py startapp quiz
+```
+
+ou
+
+```bash
+cd mythquiz
 python manage.py startapp quiz
 ```
 
