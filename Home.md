@@ -9,6 +9,8 @@ Bem-vindo ao wiki do projeto **django25**! Abaixo, você encontra o índice com 
 - [[Instalando Python e Django](https://github.com/lfernandoetec/django25/wiki/Instalando-Python-e-Django)](https://github.com/lfernandoetec/django25/wiki/Instalando-Python-e-Django)
 - [[Configurando o Visual Studio Code para Django](https://github.com/lfernandoetec/django25/wiki/Configurando-o-Visual-Studio-Code-para-Django)](https://github.com/lfernandoetec/django25/wiki/Configurando-o-Visual-Studio-Code-para-Django)
 
-*(Outras seções serão adicionadas conforme o progresso do projeto)*
+## 🚀 Iniciando o Projeto
+- [[Criando o Projeto e Rodando o Servidor](https://github.com/lfernandoetec/django25/wiki/Criando-o-Projeto-e-Rodando-o-Servidor)](https://github.com/lfernandoetec/django25/wiki/Criando-o-Projeto-e-Rodando-o-Servidor)
+- [[Configurando o Projeto Django e Primeiro Acesso ao Admin](https://github.com/lfernandoetec/django25/wiki/Configurando-o-Projeto-Django-e-Primeiro-Acesso-ao-Admin)](https://github.com/lfernandoetec/django25/wiki/Configurando-o-Projeto-Django-e-Primeiro-Acesso-ao-Admin)
 
 ---
