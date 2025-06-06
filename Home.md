@@ -12,5 +12,6 @@ Bem-vindo ao wiki do projeto **django25**! Abaixo, você encontra o índice com 
 ## 🚀 Iniciando o Projeto
 - [[Criando o Projeto e Rodando o Servidor](https://github.com/lfernandoetec/django25/wiki/Criando-o-Projeto-e-Rodando-o-Servidor)](https://github.com/lfernandoetec/django25/wiki/Criando-o-Projeto-e-Rodando-o-Servidor)
 - [[Configurando o Projeto Django e Primeiro Acesso ao Admin](https://github.com/lfernandoetec/django25/wiki/Configurando-o-Projeto-Django-e-Primeiro-Acesso-ao-Admin)](https://github.com/lfernandoetec/django25/wiki/Configurando-o-Projeto-Django-e-Primeiro-Acesso-ao-Admin)
+- [[Modelagem de Dados e Interface Administrativa](https://github.com/lfernandoetec/django25/wiki/Modelagem-de-Dados-e-Interface-Administrativa)](https://github.com/lfernandoetec/django25/wiki/Modelagem-de-Dados-e-Interface-Administrativa)
 
 ---
